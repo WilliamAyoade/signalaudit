@@ -1,0 +1,213 @@
+signal,sample_start,sample_end,pub_year,authors,journal,category,description
+AM,1963,1990,1992,Fama and French,JF,valuation,Total assets to market
+AOP,1975,1993,1998,Frankel and Lee,JAE,other,Analyst Optimism
+AbnormalAccruals,1971,1992,2001,Xie,AR,accruals,Abnormal Accruals
+Accruals,1962,1991,1996,Sloan,AR,accruals,Accruals
+AccrualsBM,1980,1998,2004,Bartov and Kim,RFQA,valuation,Book-to-market and accruals
+Activism1,1990,2001,2005,Cremers and Nair,JF,other,Takeover vulnerability
+Activism2,1990,2001,2005,Cremers and Nair,JF,ownership,Active shareholders
+AdExp,1975,1996,2001,"Chan, Lakonishok and Sougiannis",JF,R&D,Advertising Expense
+AgeIPO,1975,1987,1991,Ritter,JF,other,IPO and age
+AnalystRevision,1975,1980,1984,"Hawkins, Chamberlin, Daniel",FAJ,earnings forecast,EPS forecast revision
+AnalystValue,1975,1993,1998,Frankel and Lee,JAE,valuation,Analyst Value
+AnnouncementReturn,1977,1992,1996,"Chan, Jegadeesh and Lakonishok",JF,earnings event,Earnings announcement return
+AssetGrowth,1968,2003,2008,"Cooper, Gulen and Schill",JF,investment,Asset growth
+BM,1962,1976,1980,Stattman,Other,valuation,"Book to market, original (Stattman 1980)"
+BMdec,1963,1990,1992,Fama and French,JF,valuation,Book to market using December ME
+BPEBM,1963,2001,2007,"Penman, Richardson and Tuna",JAR,leverage,Leverage component of BM
+Beta,1929,1968,1973,Fama and MacBeth,JPE,risk,CAPM beta
+BetaFP,1929,2012,2014,Frazzini and Pedersen,JFE,other,Frazzini-Pedersen Beta
+BetaLiquidityPS,1968,1999,2003,Pastor and Stambaugh,JPE,liquidity,Pastor-Stambaugh liquidity beta
+BetaTailRisk,1963,2010,2014,Kelly and Jiang,RFS,risk,Tail risk beta
+BidAskSpread,1961,1980,1986,Amihud and Mendelson,JFE,liquidity,Bid-ask spread
+BookLeverage,1963,1990,1992,Fama and French,JF,leverage,Book leverage (annual)
+BrandInvest,1975,2010,2014,"Belo, Lin and Vitorino",RED,investment alt,Brand capital investment
+CBOperProf,1963,2014,2016,Ball et al.,JFE,profitability,Cash-based operating profitability
+CF,1968,1990,1994,"Lakonishok, Shleifer, Vishny",JF,valuation,Cash flow to market
+CPVolSpread,1996,2004,2009,Bali and Hovakimian,MS,optionrisk,Call minus Put Vol
+Cash,1972,2009,2012,Palazzo,JFE,asset composition,Cash to assets
+CashProd,1963,2003,2009,Chandrashekar and Rao,WP,profitability alt,Cash Productivity
+ChAssetTurnover,1984,2002,2008,Soliman,AR,sales growth,Change in Asset Turnover
+ChEQ,1964,2007,2010,Lockwood and Prombutr,JFR,investment,Growth in book equity
+ChForecastAccrual,1981,1996,2004,Barth and Hutton,RAS,earnings forecast,Change in Forecast and Accrual
+ChInv,1970,1997,2002,Thomas and Zhang,RAS,investment alt,Inventory Growth
+ChInvIA,1974,1988,1998,Abarbanell and Bushee,AR,investment growth,Change in capital inv (ind adj)
+ChNAnalyst,1982,2005,2008,Scherbina,ROF,earnings event,Decline in Analyst Coverage
+ChNNCOA,1984,2002,2008,Soliman,AR,investment alt,Change in Net Noncurrent Op Assets
+ChNWC,1984,2002,2008,Soliman,AR,investment alt,Change in Net Working Capital
+ChTax,1977,2006,2011,Thomas and Zhang,JAR,other,Change in Taxes
+ChangeInRecommendation,1985,1998,2004,Jegadeesh et al.,JF,recommendation,Change in recommendation
+CitationsRD,1982,2008,2013,"Hirschleifer, Hsu and Li",JFE,profitability alt,Citations to RD expenses
+CompEquIss,1968,2003,2006,Daniel and Titman,JF,external financing,Composite equity issuance
+CompositeDebtIssuance,1970,2005,2008,"Lyandres, Sun and Zhang",RFS,external financing,Composite debt issuance
+ConsRecomm,1985,1997,2001,Barber et al.,JF,recommendation,Consensus Recommendation
+ConvDebt,1985,2012,2016,Valta,JFQA,external financing,Convertible debt indicator
+CoskewACX,1963,2001,2006,"Ang, Chen and Xing",RFS,risk,Coskewness using daily returns
+Coskewness,1964,1993,2000,Harvey and Siddique,JF,risk,Coskewness
+CredRatDG,1986,1998,2001,Dichev and Piotroski,JF,other,Credit Rating Downgrade
+CustomerMomentum,1980,2004,2008,Cohen and Frazzini,JF,lead lag,Customer momentum
+DebtIssuance,1975,1989,1999,Spiess and Affleck-Graves,JFE,external financing,Debt Issuance
+DelBreadth,1979,1998,2002,"Chen, Hong and Stein",JFE,ownership,Breadth of ownership
+DelCOA,1962,2001,2005,Richardson et al.,JAE,investment alt,Change in current operating assets
+DelCOL,1962,2001,2005,Richardson et al.,JAE,external financing,Change in current operating liabilities
+DelDRC,2002,2007,2013,Prakash and Sinha,CAR,investment alt,Deferred Revenue
+DelEqu,1963,2001,2005,Richardson et al.,JAE,investment,Change in equity to assets
+DelFINL,1962,2001,2005,Richardson et al.,JAE,external financing,Change in financial liabilities
+DelLTI,1962,2001,2005,Richardson et al.,JAE,investment,Change in long-term investment
+DelNetFin,1962,2001,2005,Richardson et al.,JAE,investment alt,Change in net financial assets
+DivInit,1964,1988,1995,"Michaely, Thaler and Womack",JF,payout indicator,Dividend Initiation
+DivOmit,1964,1988,1995,"Michaely, Thaler and Womack",JF,payout indicator,Dividend Omission
+DivSeason,1927,2011,2013,Hartzmark and Salomon,JFE,payout indicator,Dividend seasonality
+DivYieldST,1936,1977,1979,Litzenberger and Ramaswamy,JFE,valuation,Predicted div yield next month
+DolVol,1966,1995,1998,"Brennan, Chordia, Subra",JFE,volume,Past trading volume
+DownRecomm,1985,1997,2001,Barber et al.,JF,earnings forecast,Down forecast EPS
+EBM,1963,2001,2007,"Penman, Richardson and Tuna",JAR,valuation,Enterprise component of BM
+EP,1957,1971,1977,Basu,JF,valuation,Earnings-to-Price Ratio
+EarnSupBig,1972,2001,2007,Hou,RFS,lead lag,Earnings surprise of big firms
+EarningsConsistency,1971,2002,2009,Alwathainani,BAR,earnings growth,Earnings consistency
+EarningsForecastDisparity,1983,2006,2011,Da and Warachka,JFE,earnings forecast,Long-vs-short EPS forecasts
+EarningsStreak,1987,2009,2012,Loh and Warachka,MS,earnings growth,Earnings surprise streak
+EarningsSurprise,1974,1981,1984,"Foster, Olsen and Shevlin",AR,earnings growth,Earnings Surprise
+EntMult,1963,2009,2011,Loughran and Wellman,JFQA,valuation,Enterprise Multiple
+EquityDuration,1962,1998,2004,"Dechow, Sloan and Soliman",RAS,valuation,Equity Duration
+ExchSwitch,1962,1990,1995,Dharan and Ikenberry,JF,other,Exchange Switch
+ExclExp,1988,1999,2003,"Doyle, Lundholm and Soliman",RAS,composite accounting,Excluded Expenses
+FEPS,1983,2002,2006,"Cen, Wei, and Zhang",WP,profitability,Analyst earnings per share
+FR,1980,2002,2006,Franzoni and Marin,JF,composite accounting,Pension Funding Status
+FirmAge,1931,1980,1984,Barry and Brown,JFE,info proxy,Firm age based on CRSP
+FirmAgeMom,1983,2001,2006,Zhang,JF,momentum,Firm Age - Momentum
+ForecastDispersion,1976,2000,2002,"Diether, Malloy and Scherbina",JF,volatility,EPS Forecast Dispersion
+Frontier,1980,2003,2009,Nguyen and Swanson,JFQA,valuation,Efficient frontier index
+GP,1963,2010,2013,Novy-Marx,JFE,profitability,gross profits / total assets
+Governance,1990,1999,2003,"Gompers, Ishii and Metrick",QJE,other,Governance Index
+GrAdExp,1974,2010,2014,Lou,RFS,investment alt,Growth in advertising expenses
+GrLTNOA,1964,1993,2003,"Fairfield, Whisenant and Yohn",AR,investment,Growth in long term operating assets
+GrSaleToGrInv,1974,1988,1998,Abarbanell and Bushee,AR,sales growth,Sales growth over inventory growth
+GrSaleToGrOverhead,1974,1988,1998,Abarbanell and Bushee,AR,sales growth,Sales growth over overhead growth
+Herf,1963,2001,2006,Hou and Robinson,JF,other,Industry concentration (sales)
+HerfAsset,1963,2001,2006,Hou and Robinson,JF,other,Industry concentration (assets)
+HerfBE,1963,2001,2006,Hou and Robinson,JF,other,Industry concentration (equity)
+High52,1963,2001,2004,George and Hwang,JF,momentum,52 week high
+IO_ShortInterest,1980,2002,2005,Asquith Pathak and Ritter,JFE,ownership,Inst own among high short interest
+IdioVol3F,1963,2000,2006,Ang et al.,JF,volatility,Idiosyncratic risk (3 factor)
+IdioVolAHT,1976,1997,2003,"Ali, Hwang, and Trombley",JFE,volatility,Idiosyncratic risk (AHT)
+Illiquidity,1964,1997,2002,Amihud,JFM,liquidity,Amihud's illiquidity
+IndIPO,1975,1987,1991,Ritter,JF,external financing,Initial Public Offerings
+IndMom,1963,1995,1999,Grinblatt and Moskowitz,JF,momentum,Industry Momentum
+IndRetBig,1972,2001,2007,Hou,RFS,lead lag,Industry return of big firms
+IntMom,1927,2010,2012,Novy-Marx,JFE,momentum,Intermediate Momentum
+IntanBM,1968,2003,2006,Daniel and Titman,JF,long term reversal,Intangible return using BM
+IntanCFP,1968,2003,2006,Daniel and Titman,JF,long term reversal,Intangible return using CFtoP
+IntanEP,1968,2003,2006,Daniel and Titman,JF,long term reversal,Intangible return using EP
+IntanSP,1968,2003,2006,Daniel and Titman,JF,long term reversal,Intangible return using Sale2P
+InvGrowth,1965,2009,2012,Belo and Lin,RFS,profitability,Inventory Growth
+InvestPPEInv,1970,2005,2008,"Lyandres, Sun and Zhang",RFS,investment,change in ppe and inv/assets
+Investment,1973,1996,2004,"Titman, Wei and Xie",JFQA,investment,Investment to revenue
+LRreversal,1929,1982,1985,De Bondt and Thaler,JF,long term reversal,Long-run reversal
+Leverage,1952,1981,1988,Bhandari,JF,leverage,Market leverage
+MRreversal,1933,1980,1985,De Bondt and Thaler,JF,long term reversal,Medium-run reversal
+MS,1978,2001,2005,Mohanram,RAS,composite accounting,Mohanram G-score
+MaxRet,1962,2005,2011,"Bali, Cakici, and Whitelaw",JFE,volatility,Maximum return over month
+MeanRankRevGrowth,1968,1990,1994,"Lakonishok, Shleifer, Vishny",JF,sales growth,Revenue Growth Rank
+Mom12m,1964,1989,1993,Jegadeesh and Titman,JF,momentum,Momentum (12 month)
+Mom12mOffSeason,1965,2002,2008,Heston and Sadka,JFE,other,Momentum without the seasonal part
+Mom6m,1964,1989,1993,Jegadeesh and Titman,JF,momentum,Momentum (6 month)
+Mom6mJunk,1985,2003,2007,Avramov et al,JF,momentum,Junk Stock Momentum
+MomOffSeason,1965,2002,2008,Heston and Sadka,JFE,other,Off season long-term reversal
+MomOffSeason06YrPlus,1965,2002,2008,Heston and Sadka,JFE,other,Off season reversal years 6 to 10
+MomOffSeason11YrPlus,1965,2002,2008,Heston and Sadka,JFE,other,Off season reversal years 11 to 15
+MomOffSeason16YrPlus,1965,2002,2008,Heston and Sadka,JFE,other,Off season reversal years 16 to 20
+MomRev,1965,2001,2006,Chan and Ko,JOIM,momentum,Momentum and LT Reversal
+MomSeason,1965,2002,2008,Heston and Sadka,JFE,other,Return seasonality years 2 to 5
+MomSeason06YrPlus,1965,2002,2008,Heston and Sadka,JFE,other,Return seasonality years 6 to 10
+MomSeason11YrPlus,1965,2002,2008,Heston and Sadka,JFE,other,Return seasonality years 11 to 15
+MomSeason16YrPlus,1965,2002,2008,Heston and Sadka,JFE,other,Return seasonality years 16 to 20
+MomSeasonShort,1965,2002,2008,Heston and Sadka,JFE,other,Return seasonality last year
+MomVol,1965,1995,2000,Lee and Swaminathan,JF,momentum,Momentum in high volume stocks
+NOA,1964,2002,2004,Hirshleifer et al.,JAE,asset composition,Net Operating Assets
+NetDebtFinance,1971,2000,2006,"Bradshaw, Richardson, Sloan",JAE,external financing,Net debt financing
+NetDebtPrice,1963,2001,2007,"Penman, Richardson and Tuna",JAR,leverage,Net debt to price
+NetEquityFinance,1971,2000,2006,"Bradshaw, Richardson, Sloan",JAE,external financing,Net equity financing
+NetPayoutYield,1984,2003,2007,Boudoukh et al.,JF,valuation,Net Payout Yield
+NumEarnIncrease,1987,2009,2012,Loh and Warachka,MS,earnings growth,Earnings streak length
+OPLeverage,1963,2008,2011,Novy-Marx,ROF,other,Operating leverage
+OScore,1981,1995,1998,Dichev,JF,default risk,O Score
+OperProf,1977,2003,2006,Fama and French,JFE,profitability,operating profits / book equity
+OperProfRD,1963,2014,2016,Ball et al.,JFE,profitability,Operating profitability R&D adjusted
+OptionVolume1,1996,2010,2012,Johnson and So,JFE,volume,Option to stock volume
+OptionVolume2,1996,2010,2012,Johnson and So,JFE,volume,Option volume to average
+OrderBacklog,1981,1999,2003,"Rajgopal, Shevlin, Venkatachalam",RAS,sales growth,Order backlog
+OrderBacklogChg,1971,1999,2007,Baik and Ahn,Other,accruals,Change in order backlog
+OrgCap,1970,2008,2013,Eisfeldt and Papanikolaou,JF,R&D,Organizational capital
+PS,1976,1996,2000,Piotroski,JAR,composite accounting,Piotroski F-score
+PatentsRD,1982,2008,2013,"Hirschleifer, Hsu and Li",JFE,profitability alt,Patents to RD expenses
+PayoutYield,1984,2003,2007,Boudoukh et al.,JF,valuation,Payout Yield
+PctAcc,1989,2008,2011,"Hafzalla, Lundholm, Van Winkle",AR,accruals,Percent Operating Accruals
+PctTotAcc,1989,2008,2011,"Hafzalla, Lundholm, Van Winkle",AR,accruals,Percent Total Accruals
+PredictedFE,1979,1993,1998,Frankel and Lee,JAE,earnings forecast,Predicted Analyst forecast error
+Price,1932,1971,1973,Blume and Husic,JF,other,Price
+PriceDelayRsq,1964,2001,2005,Hou and Moskowitz,RFS,lead lag,Price delay r square
+PriceDelaySlope,1964,2001,2005,Hou and Moskowitz,RFS,lead lag,Price delay coeff
+PriceDelayTstat,1964,2001,2005,Hou and Moskowitz,RFS,lead lag,Price delay SE adjusted
+ProbInformedTrading,1984,1998,2002,"Easley, Hvidkjaer and O'Hara",JF,liquidity,Probability of Informed Trading
+RD,1975,1995,2001,"Chan, Lakonishok and Sougiannis",JF,R&D,R&D over market cap
+RDAbility,1980,2009,2013,"Cohen, Diether and Malloy",RFS,other,R&D ability
+RDIPO,1980,1995,2006,"Gou, Lev and Shi",JBFA,R&D,IPO and no R&D spending
+RDS,1976,2003,2011,Landsman et al.,AR,composite accounting,Real dirty surplus
+RDcap,1980,2007,2011,Li,RFS,asset composition,R&D capital-to-assets
+REV6,1977,1992,1996,"Chan, Jegadeesh and Lakonishok",JF,earnings forecast,Earnings forecast revisions
+RIO_Disp,1980,2003,2005,Nagel,JFE,short sale constraints,Inst Own and Forecast Dispersion
+RIO_MB,1980,2003,2005,Nagel,JFE,short sale constraints,Inst Own and Market to Book
+RIO_Turnover,1980,2003,2005,Nagel,JFE,short sale constraints,Inst Own and Turnover
+RIO_Volatility,1980,2003,2005,Nagel,JFE,short sale constraints,Inst Own and Idio Vol
+RIVolSpread,1996,2004,2009,Bali and Hovakimian,MS,optionrisk,Realized minus Implied Vol
+RealizedVol,1963,2000,2006,Ang et al.,JF,volatility,Realized (Total) Volatility
+Recomm_ShortInterest,1994,2006,2011,"Drake, Rees and Swanson",AR,recommendation,Analyst Recommendations and Short-Interest
+ResidualMomentum,1930,2009,2011,"Blitz, Huij and Martens",JEmpFin,momentum,Momentum based on FF3 residuals
+ReturnSkew,1963,2012,2015,"Bali, Engle and Murray",Book,risk,Return skewness
+ReturnSkew3F,1963,2012,2015,"Bali, Engle and Murray",Book,risk,Idiosyncratic skewness (3F model)
+RevenueSurprise,1987,2003,2006,Jegadeesh and Livnat,JAE,sales growth,Revenue Surprise
+RoE,1979,1993,1996,Haugen and Baker,JFE,profitability,net income / book equity
+SP,1979,1991,1996,"Barbee, Mukherji and Raines",FAJ,valuation,Sales-to-price
+STreversal,1934,1987,1990,Jegadeesh,JF,short-term reversal,Short term reversal
+ShareIss1Y,1970,2003,2008,Pontiff and Woodgate,JF,external financing,Share issuance (1 year)
+ShareIss5Y,1968,2003,2006,Daniel and Titman,JF,external financing,Share issuance (5 year)
+ShareRepurchase,1980,1990,1995,"Ikenberry, Lakonishok, Vermaelen",JFE,payout indicator,Share repurchases
+ShareVol,1962,1991,1998,"Datar, Naik and Radcliffe",JFM,volume,Share Volume
+ShortInterest,1976,1993,2001,Dechow et al.,JFE,short sale constraints,Short Interest
+Size,1926,1975,1981,Banz,JFE,size,Size
+SmileSlope,1996,2005,2011,Yan,JFE,optionrisk,Put volatility minus call volatility
+Spinoff,1965,1988,1993,"Cusatis, Miles and Woolridge",JFE,other,Spinoffs
+SurpriseRD,1974,2001,2004,"Eberhart, Maxwell and Siddique",JF,R&D,Unexpected R&D increase
+Tax,1973,2000,2004,Lev and Nissim,AR,other,Taxable income to income
+TotalAccruals,1962,2001,2005,Richardson et al.,JAE,investment alt,Total accruals
+TrendFactor,1930,2014,2016,"Han, Zhou, Zhu",JFE,momentum,Trend Factor
+UpRecomm,1985,1997,2001,Barber et al.,JF,earnings forecast,Up Forecast
+VarCF,1979,1993,1996,Haugen and Baker,JFE,cash flow risk,Cash-flow  to price variance
+VolMkt,1979,1993,1996,Haugen and Baker,JFE,volume,Volume to market equity
+VolSD,1966,1995,2001,"Chordia, Subra, Anshuman",JFE,liquidity,Volume Variance
+VolumeTrend,1979,1993,1996,Haugen and Baker,JFE,volume,Volume Trend
+XFIN,1971,2000,2006,"Bradshaw, Richardson, Sloan",JAE,external financing,Net external financing
+betaVIX,1986,2000,2006,Ang et al.,JF,volatility,Systematic volatility
+cfp,1973,1997,2004,"Desai, Rajgopal, Venkatachalam",AR,valuation,Operating Cash flows to price
+dCPVolSpread,1996,2011,2014,"An, Ang, Bali, Cakici",JF,informed trading,Change in put vol minus change in call vol
+dNoa,1964,2002,2004,"Hirshleifer, Hou, Teoh, Zhang",JAE,investment,change in net operating assets
+dVolCall,1996,2011,2014,"An, Ang, Bali, Cakici",JF,informed trading,Change in call vol
+dVolPut,1996,2011,2014,"An, Ang, Bali, Cakici",JF,informed trading,Change in put vol
+fgr5yrLag,1983,1990,1996,La Porta,JF,earnings forecast,Long-term EPS forecast
+grcapx,1976,1999,2006,Anderson and Garcia-Feijoo,JF,investment growth,Change in capex (two years)
+grcapx3y,1976,1999,2006,Anderson and Garcia-Feijoo,JF,investment growth,Change in capex (three years)
+hire,1965,2010,2014,"Bazdresch, Belo and Lin",JPE,investment alt,Employment growth
+iomom_cust,1986,2005,2010,Menzly and Ozbas,JF,lead lag,Customers momentum
+iomom_supp,1986,2005,2010,Menzly and Ozbas,JF,lead lag,Suppliers momentum
+realestate,1971,2005,2010,Tuzel,RFS,asset composition,Real estate holdings
+retConglomerate,1977,2009,2012,Cohen and Lou,JFE,lead lag,Conglomerate return
+roaq,1976,2005,2010,"Balakrishnan, Bartov and Faurel",JAE,profitability,Return on assets (qtrly)
+sfe,1982,1998,2001,"Elgers, Lo and Pfeiffer",AR,valuation,Earnings Forecast to price
+sinAlgo,1926,2006,2009,Hong and Kacperczyk,JFE,other,Sin Stock (selection criteria)
+skew1,1996,2005,2010,"Xing, Zhang and Zhao",JFQA,optionrisk,Volatility smirk near the money
+std_turn,1966,1995,2001,"Chordia, Subra, Anshuman",JFE,liquidity,Share turnover volatility
+tang,1973,2001,2009,Hahn and Lee,JF,asset composition,Tangibility
+zerotrade12M,1960,2003,2006,Liu,JFE,liquidity,Days with zero trades
+zerotrade1M,1960,2003,2006,Liu,JFE,liquidity,Days with zero trades
+zerotrade6M,1960,2003,2006,Liu,JFE,liquidity,Days with zero trades
